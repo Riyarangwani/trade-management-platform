@@ -1,7 +1,6 @@
 # Fauxnance Trading Platform
 
 A sophisticated **microservices-based trading and analytics platform** built as a capstone project by Team 5. Enables users to buy/sell financial instruments through a REST API, processes orders asynchronously via Kafka event streaming, and provides real-time analytics via Python ETL.
-
 ## 🚀 Quick Start (5 minutes)
 
 ### Prerequisites
